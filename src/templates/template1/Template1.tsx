@@ -4,14 +4,14 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 // import { useDispatch } from "react-redux";
 // import { saveFormData } from "../../redux/formSlice";
-// import { useAppSelector } from '../../hooks/hooks';
+import { useAppSelector,useAppDispatch } from '../../hooks/hooks';
 import { useState } from "react";
 // import { RootState } from "../../redux/store";
 import { useRef } from "react";
 import { useReactToPrint } from "react-to-print";
 import "./Template1.css"
-import { useDispatch } from "react-redux";
-import { saveUserData } from "../../redux/formSlice";
+// import { useDispatch, useSelector } from "react-redux";
+import { saveUserData } from "../../redux/userSlice";
 import { Link } from "react-router-dom";
 
 
@@ -31,8 +31,15 @@ const signupSchema = z.object({
 });
 
 export default function Template1() {
-    const dispatch = useDispatch();
+    // const dispatch = useDispatch();
     // const storedData = useSelector((state) => state.user.userData);
+    const dispatch = useAppDispatch();
+
+const storedData = useAppSelector(
+  (state) => state.user.userData
+);
+
+    console.log(storedData)
 
     const [photoURL, setPhotoURL] = useState("");
     const {

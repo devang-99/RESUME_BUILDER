@@ -42,7 +42,7 @@ const navigate = useNavigate();
 
         
         <div className="products">
-          <Link to="/template1" ><img  className="product-card" src="https://www.myperfectresume.com/wp-content/uploads/2025/08/office-assistant-entry-level-resume-ice-blue-color.svg" alt="" /></Link>
+          <Link to="/template1/real" ><img  className="product-card" src="https://www.myperfectresume.com/wp-content/uploads/2025/08/office-assistant-entry-level-resume-ice-blue-color.svg" alt="" /></Link>
           <Link to="/template2"><img  className="product-card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3n4_QYc5yvprpVuhXk1ukVdyx_Fo0U2qZTw&s" alt="" /></Link>
           <Link to="template3"><img  className="product-card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjdiTbgDiV4Hu2yw_OOB0wzqS190x8CWD3vw&s" alt="" /></Link>
           <Link to="/template1"><img  className="product-card" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwm7N7QxVqSHeNyONdm_fq-lO-l8VF_JrG1Q&s" alt="" /></Link>
